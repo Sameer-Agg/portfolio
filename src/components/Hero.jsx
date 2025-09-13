@@ -11,7 +11,7 @@ const Hero = () => {
         <div>
             <div className=" flex items-center gap-3 ">
                 <figure className="reveal-left img-box w-9 h-9 rounded-lg ">
-                    <img src="/avatar-1.jpg" width={30} height={30}  alt="Sameer Aggarwal" className='img-cover ' />
+                    <img src="./avatar-1.jpg" width={30} height={30}  alt="Sameer Aggarwal" className='img-cover ' />
                   
                 </figure>
 

@@ -12,7 +12,7 @@ const Header = () => {
         {/* */}
         <h1>
           <a href="" className="logo ">
-            <img src="/logo.svg" className="reveal-down" alt="logo" height={40} width={40} />
+            <img src="./logo.svg" className="reveal-down" alt="logo" height={40} width={40} />
           </a>
         </h1>
 

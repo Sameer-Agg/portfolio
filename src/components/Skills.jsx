@@ -5,42 +5,42 @@ const Skills = () => {
 
     const skillItem = [
   {
-    imgSrc: '/figma.svg',
+    imgSrc: './figma.svg',
     label: 'Figma',
     desc: 'Design tool'
   },
   {
-    imgSrc: '/css3.svg',
+    imgSrc: './css3.svg',
     label: 'CSS',
     desc: 'User Interface'
   },
   {
-    imgSrc: '/javascript.svg',
+    imgSrc: './javascript.svg',
     label: 'JavaScript',
     desc: 'Interaction'
   },
   {
-    imgSrc: '/nodejs.svg',
+    imgSrc: './nodejs.svg',
     label: 'NodeJS',
     desc: 'Web Server'
   },
   {
-    imgSrc: '/expressjs.svg',
+    imgSrc: './expressjs.svg',
     label: 'ExpressJS',
     desc: 'Node Framework'
   },
   {
-    imgSrc: '/mongodb.svg',
+    imgSrc: './mongodb.svg',
     label: 'MongoDB',
     desc: 'Database'
   },
   {
-    imgSrc: '/react.svg',
+    imgSrc: './react.svg',
     label: 'React',
     desc: 'Framework'
   },
   {
-    imgSrc: '/tailwindcss.svg',
+    imgSrc: './tailwindcss.svg',
     label: 'TailwindCSS',
     desc: 'User Interface'
   },

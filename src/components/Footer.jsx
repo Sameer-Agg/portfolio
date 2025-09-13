@@ -90,7 +90,7 @@ const Footer = () => {
 
         <div className="flex items-center justify-between  pt-10  mb-8">
           <a href="" className="reveal-up">
-            <img src="/logo.svg" alt="logo" height={40} width={40} />
+            <img src="./logo.svg" alt="logo" height={40} width={40} />
           </a>
 
           <p className="text-zinc-500 text-sm reveal-up"> &copy; 2025 <span className="text-zinc-200">Sameer Aggarwal</span></p>

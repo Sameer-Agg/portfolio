@@ -4,13 +4,13 @@ import PortfolioCard from "./PortfolioCard";
 const Work = () => {
   const works = [
     {
-      imgSrc: "/project-1.png",
+      imgSrc: "./project-1.png",
       title: "Mern Food Ordering Site",
       tags: ["Auth", "Development"],
       projectLink: "https://effervescent-taiyaki-8e87ec.netlify.app/",
     },
     {
-      imgSrc: "/project-2.png",
+      imgSrc: "./project-2.png",
       title: "AI Resume Analyzer",
       tags: ["AI", "API","Gemini"],
       projectLink: "https://ai-resume-anayzer.netlify.app/",

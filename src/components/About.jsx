@@ -35,7 +35,7 @@ const About = () => {
                         ))
                     }
 
-                    <img src="/logo.svg" className='ml-auto md:w-[40px] md:h-[40px] ' width={30} height={30} alt="logo" />
+                    <img src="./logo.svg" className='ml-auto md:w-[40px] md:h-[40px] ' width={30} height={30} alt="logo" />
                 </div>
             </div>
         </div>
